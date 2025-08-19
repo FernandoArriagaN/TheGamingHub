@@ -62,7 +62,7 @@ const SpecialOffers = () => {
     if (newGamesStatus === 'idle') {
         dispatch(fetchNewGames());
     }
- }, [newGamesStatus, priceGamesStatus, topGamesStatus, dispatch, newGames]);
+ }, [newGamesStatus, priceGamesStatus, topGamesStatus, dispatch, topGames, newGames]);
 
     if(topGamesStatus === 'loading' || newGamesStatus === 'loading') {
         return <p>CRGANDO JUEGOS...</p>
@@ -82,9 +82,11 @@ const SpecialOffers = () => {
                 });
             }
         };
-        return <ScrollButtonRelases onClick={handleScroll}>{'<'} </ScrollButtonRelases>,
+        return (
+        <>
+        <ScrollButtonRelases onClick={handleScroll}>{'<'} </ScrollButtonRelases>
             <ScrollButtonTop onClick={handleScroll}>{'<'} </ScrollButtonTop>
-
+        </>)
     };
 
 
@@ -98,8 +100,11 @@ const SpecialOffers = () => {
             }
         };
 
-        return <ScrollButtonRelases onClick={handleScroll}>{'>'} </ScrollButtonRelases>,
+        return (
+        <>
+        <ScrollButtonRelases onClick={handleScroll}>{'>'} </ScrollButtonRelases>
             <ScrollButtonTop onClick={handleScroll}>{'>'} </ScrollButtonTop>
+        </>)
     }       
 
 

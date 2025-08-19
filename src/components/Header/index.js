@@ -5,7 +5,6 @@ import { toggleMenu } from '../../redux/slices/menuSlice';
 import { useEffect, useRef } from 'react';
 
 import gsap from 'gsap';
-import Cart from '../Cart';
 import { toggleCart } from '../../redux/slices/cartSlice';
 import { Link, useLocation } from 'react-router-dom';
 

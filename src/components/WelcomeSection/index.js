@@ -1,5 +1,5 @@
 import gsap from "gsap";
-import { GamingContainer, HubContainer, ImageWelcomeContainer, InfoContainer, InfoText, LogoContainer, StoreTitle, TheContainer, WelcomeSectionContainer, WelcomeText } from "./styles";
+import { GamingContainer, HubContainer, ImageWelcomeContainer, InfoContainer, InfoText, LogoContainer, TheContainer, WelcomeSectionContainer, WelcomeText } from "./styles";
 import { useEffect, useRef } from "react";
 
 

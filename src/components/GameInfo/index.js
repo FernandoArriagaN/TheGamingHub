@@ -3,7 +3,6 @@ import { AbutGame, GameContainer, GameVideo, InfoContainer, RatingText, RelaseTe
 import { useDispatch, useSelector } from "react-redux";
 import { useEffect } from "react";
 import { fetchGameDescription, fetchTrailers } from "../../redux/slices/gamesSlice";
-import { GameTitle } from "../SpecialOffers/GameCard/styles";
 
 
 
