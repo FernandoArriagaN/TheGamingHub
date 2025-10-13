@@ -19,7 +19,7 @@ Su objetivo principal es brindar una experiencia interactiva para los usuarios q
 - **React** 
 - **Redux Toolkit**   
 - **Axios**   
-- **JavaScript (ES6+)**
+- **JavaScript **
 - **HTML5 y CSS3**
 
 ## Funcionalidades principales
