@@ -5,6 +5,7 @@ import { fetchNewGames, fetchTopGames, fethPriceGames } from "../../redux/slices
 import { CardContainer, CarrouselRelasesContainer, TopGamesContainer, CarrouselTopContainer,NewRelasesContainer, OffersContainer, TitleContainer, TitleTopContainer, ScrollButtonRelases, ScrollButtonTop } from "./styles";
 import { addToCart } from "../../redux/slices/cartSlice";
 import { useNavigate } from "react-router-dom";
+import { type } from "@testing-library/user-event/dist/type";
 
 
 const SpecialOffers = () => {
@@ -82,11 +83,9 @@ const SpecialOffers = () => {
                 });
             }
         };
-        return (
-        <>
-        <ScrollButtonRelases onClick={handleScroll}>{'<'} </ScrollButtonRelases>
-            <ScrollButtonTop onClick={handleScroll}>{'<'} </ScrollButtonTop>
-        </>)
+        const Button = type === "relases" ? ScrollButtonRelases : ScrollButtonTop;
+
+    return <Button onClick={handleScroll}>{'<'}</Button>;
     };
 
 
@@ -100,11 +99,9 @@ const SpecialOffers = () => {
             }
         };
 
-        return (
-        <>
-        <ScrollButtonRelases onClick={handleScroll}>{'>'} </ScrollButtonRelases>
-            <ScrollButtonTop onClick={handleScroll}>{'>'} </ScrollButtonTop>
-        </>)
+        const Button = type === "relases" ? ScrollButtonRelases : ScrollButtonTop;
+
+    return <Button onClick={handleScroll}>{'>'}</Button>;
     }       
 
 
