@@ -3,7 +3,7 @@
 
 
 
-<img width="1581" height="728" alt="gming hub" src="https://github.com/user-attachments/assets/27ccc666-fb04-4292-8b33-001f0e802619" />
+<img width="1581" height="728" alt="gmingHubCaratula" src="https://github.com/user-attachments/assets/27ccc666-fb04-4292-8b33-001f0e802619" />
 
 
 **The Gaming Hub** es una aplicación web enfocada en los amantes de los videojuegos.  
